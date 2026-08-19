@@ -24,7 +24,7 @@ WordMaker 是一个自动批量生成word的工具，实现了从word模板生�
 
 | key                   | selections                    | note                          |
 | --------------------- | ----------------------------- | ----------------------------- |
-| default_marking_color | 红色,黑色,蓝色,金色,绿色,黄色 | 支持识别模板标记的颜色        |
+| default_marking_color | 红色,自动(黑),黑色,蓝色,金色,绿色,黄色 | 支持识别模板标记的颜色        |
 | default_api           | kWPS,WPS,Office               | 支持wps和office应用(默认kWPS) |
 
 ### attention
